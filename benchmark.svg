@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 458" width="960" height="458" role="img" aria-label="Which model best ranks cancellation risk?">
+<rect width="960" height="458" rx="10" fill="#f5f8fa"/>
+<text x="32" y="34" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="14" font-weight="700" fill="#007268">TELECOM     /     VALIDATION SET     •     1,600 SYNTHETIC ACCOUNTS</text>
+<text x="31" y="73" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="25" font-weight="700" fill="#142e3c">Which model best ranks cancellation risk?</text>
+<text x="32" y="115" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#446273">Candidate</text>
+<text x="270" y="115" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#446273">ROC-AUC</text>
+<text x="621" y="115" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="15" font-weight="700" fill="#446273">Average precision</text>
+<path d="M30 132 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="161" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="700" fill="#142e3c">XGBoost depth 2</text>
+<rect x="270" y="149" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="149" width="178.821" height="12" rx="3" fill="#067e71"/>
+<text x="567" y="161" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.8723</text>
+<rect x="621" y="149" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="149" width="145.775" height="12" rx="3" fill="#3861ad"/>
+<text x="918" y="161" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.7111</text>
+<path d="M30 180 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="209" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">XGBoost depth 4</text>
+<rect x="270" y="197" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="197" width="177.674" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="209" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.8667</text>
+<rect x="621" y="197" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="197" width="143.746" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="209" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.7012</text>
+<path d="M30 228 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="257" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">Random forest</text>
+<rect x="270" y="245" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="245" width="175.500" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="257" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.8561</text>
+<rect x="621" y="245" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="245" width="136.838" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="257" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.6675</text>
+<path d="M30 276 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="305" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">Logistic regression</text>
+<rect x="270" y="293" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="293" width="175.418" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="305" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.8557</text>
+<rect x="621" y="293" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="293" width="138.744" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="305" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.6768</text>
+<path d="M30 324 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="353" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">Extra trees</text>
+<rect x="270" y="341" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="341" width="169.002" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="353" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.8244</text>
+<rect x="621" y="341" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="341" width="127.038" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="353" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.6197</text>
+<path d="M30 372 H930" stroke="#dce5e9" stroke-width="1"/>
+<text x="32" y="401" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="start" font-size="16" font-weight="400" fill="#142e3c">Decision tree</text>
+<rect x="270" y="389" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="270" y="389" width="163.857" height="12" rx="3" fill="#69a9a0"/>
+<text x="567" y="401" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.7993</text>
+<rect x="621" y="389" width="205" height="12" rx="3" fill="#e0e8eb"/><rect x="621" y="389" width="116.051" height="12" rx="3" fill="#829bbe"/>
+<text x="918" y="401" font-family="DejaVu Sans, Arial, sans-serif" text-anchor="end" font-size="16" font-weight="700" fill="#142e3c">0.5661</text>
+</svg>

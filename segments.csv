@@ -1,0 +1,28 @@
+contract,network,tenure_band,accounts,cancellations,churn_pct,missing_bills,known_cancelled_mrr
+Annual,DSL,01-11 months,100,26,26.0,2,12483.95
+Annual,DSL,12-36 months,217,21,9.68,5,11223.52
+Annual,DSL,37-72 months,304,20,6.58,4,10250.46
+Annual,Fibre,01-11 months,157,76,48.41,4,55114.94
+Annual,Fibre,12-36 months,327,67,20.49,4,51360.75
+Annual,Fibre,37-72 months,510,79,15.49,5,59191.89
+Annual,Mobile,01-11 months,99,37,37.37,1,20337.13
+Annual,Mobile,12-36 months,197,28,14.21,1,14435.15
+Annual,Mobile,37-72 months,346,26,7.51,11,14017.13
+Monthly,DSL,01-11 months,181,83,45.86,2,44021.81
+Monthly,DSL,12-36 months,398,106,26.63,9,57123.58
+Monthly,DSL,37-72 months,612,128,20.92,14,68070.98
+Monthly,Fibre,01-11 months,312,217,69.55,5,161351.31
+Monthly,Fibre,12-36 months,717,323,45.05,16,239606.08
+Monthly,Fibre,37-72 months,985,284,28.83,11,213328.16
+Monthly,Mobile,01-11 months,157,80,50.96,1,43314.94
+Monthly,Mobile,12-36 months,413,106,25.67,12,55809.39
+Monthly,Mobile,37-72 months,603,102,16.92,13,53787.44
+Two years,DSL,01-11 months,49,4,8.16,0,2289.65
+Two years,DSL,12-36 months,123,7,5.69,4,3942.78
+Two years,DSL,37-72 months,197,4,2.03,4,2233.69
+Two years,Fibre,01-11 months,84,20,23.81,1,15479.86
+Two years,Fibre,12-36 months,231,34,14.72,4,25883.66
+Two years,Fibre,37-72 months,299,23,7.69,3,18148.83
+Two years,Mobile,01-11 months,52,14,26.92,1,7158.51
+Two years,Mobile,12-36 months,139,6,4.32,2,3241.66
+Two years,Mobile,37-72 months,191,11,5.76,1,6247.47

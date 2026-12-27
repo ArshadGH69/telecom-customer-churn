@@ -1,0 +1,54 @@
+{
+  "rows": 8000,
+  "features": 21,
+  "churn_rate": 0.2415,
+  "sizes": [
+    4800,
+    1600,
+    1600
+  ],
+  "validation": [
+    {
+      "model": "XGBoost depth 2",
+      "roc_auc": 0.8723,
+      "average_precision": 0.7111,
+      "brier_loss": 0.1192
+    },
+    {
+      "model": "XGBoost depth 4",
+      "roc_auc": 0.8667,
+      "average_precision": 0.7012,
+      "brier_loss": 0.1179
+    },
+    {
+      "model": "Random forest",
+      "roc_auc": 0.8561,
+      "average_precision": 0.6675,
+      "brier_loss": 0.1289
+    },
+    {
+      "model": "Logistic regression",
+      "roc_auc": 0.8557,
+      "average_precision": 0.6768,
+      "brier_loss": 0.1229
+    },
+    {
+      "model": "Extra trees",
+      "roc_auc": 0.8244,
+      "average_precision": 0.6197,
+      "brier_loss": 0.1397
+    },
+    {
+      "model": "Decision tree",
+      "roc_auc": 0.7993,
+      "average_precision": 0.5661,
+      "brier_loss": 0.1414
+    }
+  ],
+  "selected": "XGBoost depth 2",
+  "test": {
+    "roc_auc": 0.8607,
+    "average_precision": 0.6949,
+    "brier_loss": 0.1215
+  }
+}
